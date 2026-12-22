@@ -4,58 +4,104 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>선생님의 과학 자료실</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: "맑은 고딕", sans-serif;
-      background: #f2f7ff;
-      color: #26334a;
-      line-height: 1.7;
-    }
+<style>
+  * {
+    box-sizing: border-box;
+  }
 
-    header {
-      padding: 60px 20px;
-      text-align: center;
-      background: #dceaff;
-    }
+  body {
+    margin: 0;
+    font-family: "맑은 고딕", sans-serif;
+    color: #25334b;
+    background: #f3f7fc;
+    line-height: 1.7;
+  }
 
-    h1 {
-      margin: 0 0 10px;
-      color: #2856a1;
-    }
+  header {
+    padding: 72px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #dceaff, #e8e2ff);
+  }
 
-    main {
-      max-width: 850px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
+  header h1 {
+    margin: 0 0 12px;
+    color: #3159a2;
+    font-size: clamp(1.8rem, 5vw, 2.7rem);
+  }
 
-    .cards {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
+  header p {
+    margin: 0;
+    color: #526582;
+  }
 
-    .card {
-      flex: 1 1 200px;
-      padding: 24px;
-      background: white;
-      border-radius: 16px;
-      box-shadow: 0 4px 16px #dce5f3;
-    }
+  main {
+    max-width: 1050px;
+    margin: 45px auto;
+    padding: 0 20px;
+  }
 
-    .card h2 {
-      margin-top: 0;
-      font-size: 1.2rem;
-    }
+  main > h2 {
+    margin-bottom: 8px;
+    color: #253c67;
+  }
 
-    footer {
-      padding: 30px 20px;
-      text-align: center;
-      color: #71809a;
-      font-size: 0.9rem;
-    }
-  </style>
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 28px;
+  }
+
+  .card {
+    flex: 1 1 250px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e3eaf5;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(53, 85, 130, 0.08);
+  }
+
+  .card h2 {
+    margin: 0 0 12px;
+    color: #3159a2;
+    font-size: 1.25rem;
+  }
+
+  .card p {
+    color: #5e6c80;
+  }
+
+  .card ul {
+    padding-left: 20px;
+  }
+
+  .card li {
+    margin: 12px 0;
+  }
+
+  .card a {
+    color: #315eb3;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .card a:hover {
+    color: #7854bc;
+    text-decoration: underline;
+  }
+
+  .card a:focus-visible {
+    outline: 3px solid #7854bc;
+    outline-offset: 3px;
+  }
+
+  footer {
+    padding: 35px 20px;
+    text-align: center;
+    color: #78869a;
+    font-size: 0.9rem;
+  }
+</style>
 </head>
 <body>
   <header>
